@@ -1,0 +1,55 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 23,
+  "boxShadow": "none",
+  "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "buttonVariant": "PRIMARY",
+  "disabledWhenInvalid": false,
+  "dynamicBindingPathList": [
+    {
+      "key": "buttonColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "isDefaultClickDisabled": true,
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "30sgkmh0gk",
+  "leftColumn": 23,
+  "minWidth": 120,
+  "mobileBottomRow": 22,
+  "mobileLeftColumn": 23,
+  "mobileRightColumn": 39,
+  "mobileTopRow": 18,
+  "needsErrorInfo": false,
+  "onClick": "{{ MetaApp.addConfigRow({\n    key: Keyname.text,\n    default_status: Status.selectedOptionValue,\n    default_daily_budget: Budget.text,\n    device: Device.selectedOptionValue,\n    optimization_goal: Optimization_Goal.selectedOptionValue,\n    bid_strategy: Bid_Strategy.selectedOptionValue,\n    bid_control: Bid.text,\n    business: appsmith.store.business\n}) }}",
+  "parentColumnSpace": 15.53125,
+  "parentId": "pyrg134w18",
+  "parentRowSpace": 10,
+  "placement": "CENTER",
+  "recaptchaType": "V3",
+  "renderMode": "CANVAS",
+  "resetFormOnClick": false,
+  "responsiveBehavior": "hug",
+  "rightColumn": 39,
+  "text": "Add New Config",
+  "topRow": 19,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "i0jxncfgtm",
+  "widgetName": "Button6"
+}

@@ -1,0 +1,20 @@
+UPDATE meta_adset_rows
+SET
+  ad_account_id = {{this.params.ad_account_id}},
+  campaign_mode = {{this.params.campaign_mode}},
+  campaign_id = {{this.params.campaign_id}},
+  campaign_comment = {{this.params.campaign_comment}},
+  adset_mode = {{this.params.adset_mode}},
+  adset_id = {{this.params.adset_id}},
+  adset_comment = {{this.params.adset_comment}},
+  country = {{this.params.country}},
+  destination_url = {{this.params.destination_url}},
+  primary_text = {{this.params.primary_text}},
+  headline = {{this.params.headline}},
+  cta = {{this.params.cta}},
+  asset_policy = {{this.params.asset_policy}},
+  assets = {{this.params.assets}},
+  status = {{this.params.status}},
+	fb_config_key = {{this.params.fb_config_key}},
+  error = {{this.params.error}}
+WHERE row_id = {{this.params.row_id}};

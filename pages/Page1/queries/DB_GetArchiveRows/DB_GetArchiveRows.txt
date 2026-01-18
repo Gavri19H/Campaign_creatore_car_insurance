@@ -1,0 +1,3 @@
+SELECT * FROM meta_adset_rows_archive 
+WHERE owner_email = '{{appsmith.user.email}}' 
+ORDER BY created_at DESC;

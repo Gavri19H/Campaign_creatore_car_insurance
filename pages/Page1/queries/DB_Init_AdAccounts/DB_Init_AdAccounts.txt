@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS meta_user_ad_accounts (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  business VARCHAR(255) NOT NULL,
+  label VARCHAR(255) NOT NULL,
+  ad_account_id VARCHAR(64) NOT NULL,
+  active TINYINT(1) NOT NULL DEFAULT 1,
+  UNIQUE KEY uniq_business_account (business, ad_account_id)
+);

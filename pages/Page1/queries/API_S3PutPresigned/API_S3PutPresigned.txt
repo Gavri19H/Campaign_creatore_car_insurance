@@ -1,0 +1,1 @@
+{{ fpAssets.files?.[Number(this.params.fileIndex)]?.data }}

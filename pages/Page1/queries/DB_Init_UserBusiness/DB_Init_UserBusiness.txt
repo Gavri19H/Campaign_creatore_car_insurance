@@ -1,0 +1,14 @@
+CREATE TABLE IF NOT EXISTS meta_user_business_map (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  email VARCHAR(255) NOT NULL,
+  business VARCHAR(255) NOT NULL,
+  active TINYINT(1) NOT NULL DEFAULT 1,
+  UNIQUE KEY uniq_email (email)
+);
+
+INSERT INTO meta_user_business_map (email, business, active)
+VALUES
+('daniel@kodigital.io','Doc',1),
+('annamwitkop@gmail.com','Ana',1),
+('liron@media-smarter.com','Liron',1)
+ON DUPLICATE KEY UPDATE business = VALUES(business), active = VALUES(active);

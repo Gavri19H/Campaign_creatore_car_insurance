@@ -1,0 +1,16 @@
+CREATE TABLE IF NOT EXISTS meta_user_ad_accounts (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  manager_email VARCHAR(255) NOT NULL,
+  label VARCHAR(255) NOT NULL,
+  ad_account_id VARCHAR(64) NOT NULL,
+  active TINYINT(1) NOT NULL DEFAULT 1,
+  UNIQUE KEY uniq_manager_account (manager_email, ad_account_id)
+);
+
+CREATE TABLE IF NOT EXISTS meta_destination_versions (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  label VARCHAR(255) NOT NULL,
+  url TEXT NOT NULL,
+  active TINYINT(1) NOT NULL DEFAULT 1,
+  sort_order INT NOT NULL DEFAULT 0
+);

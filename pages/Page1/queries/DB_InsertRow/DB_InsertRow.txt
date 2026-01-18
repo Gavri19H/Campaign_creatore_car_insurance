@@ -1,0 +1,23 @@
+INSERT INTO meta_adset_rows (
+  row_id,
+	owner_email,
+  ad_account_id,
+  campaign_mode, campaign_id, campaign_comment,
+  adset_mode, adset_id, adset_comment,
+  country,
+  destination_url, primary_text, headline, cta,
+  asset_policy,
+  assets,
+  status
+) VALUES (
+  {{this.params.row_id}},
+	'{{appsmith.user.email}}',
+  {{this.params.ad_account_id}},
+  {{this.params.campaign_mode}}, {{this.params.campaign_id}}, {{this.params.campaign_comment}},
+  {{this.params.adset_mode}}, {{this.params.adset_id}}, {{this.params.adset_comment}},
+  {{this.params.country}},
+  {{this.params.destination_url}}, {{this.params.primary_text}}, {{this.params.headline}}, {{this.params.cta}},
+  {{this.params.asset_policy}},
+  {{this.params.assets}},
+  {{this.params.status}}
+);

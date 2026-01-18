@@ -1,0 +1,60 @@
+{
+  "allowedFileTypes": [
+    "video/*",
+    ".png",
+    "*",
+    "image/*",
+    "audio/*",
+    "text/*",
+    ".doc",
+    "image/jpeg"
+  ],
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 46,
+  "boxShadow": "none",
+  "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "buttonColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicPropertyPathList": [],
+  "dynamicTriggerPathList": [],
+  "dynamicTyping": true,
+  "fileDataType": "Binary",
+  "files": [],
+  "isDefaultClickDisabled": true,
+  "isDisabled": false,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "gfn6qe0tv1",
+  "label": "Select Files",
+  "leftColumn": 3,
+  "maxFileSize": "50",
+  "maxNumFiles": "10",
+  "minWidth": 120,
+  "mobileBottomRow": 13,
+  "mobileLeftColumn": 21,
+  "mobileRightColumn": 37,
+  "mobileTopRow": 9,
+  "needsErrorInfo": false,
+  "originalBottomRow": 46,
+  "originalTopRow": 38,
+  "parentColumnSpace": 6.9375,
+  "parentId": "stzxiio3lb",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "hug",
+  "rightColumn": 26,
+  "selectedFiles": [],
+  "topRow": 38,
+  "type": "FILE_PICKER_WIDGET_V2",
+  "version": 1,
+  "widgetId": "8qe7u7gf3k",
+  "widgetName": "fpAssets"
+}

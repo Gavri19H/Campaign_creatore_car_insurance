@@ -1,0 +1,4 @@
+SELECT label, url
+FROM meta_destination_versions
+WHERE active = 1
+ORDER BY sort_order ASC, label ASC;

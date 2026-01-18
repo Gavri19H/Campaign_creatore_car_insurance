@@ -1,0 +1,59 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 23,
+  "boxShadow": "none",
+  "defaultOptionValue": "Lowest cost",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "guh9ahgq4q",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Bid Strategy",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 0,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 23,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 11,
+  "mobileTopRow": 16,
+  "needsErrorInfo": false,
+  "optionLabel": "name",
+  "optionValue": "code",
+  "parentColumnSpace": 15.53125,
+  "parentId": "pyrg134w18",
+  "parentRowSpace": 10,
+  "placeholderText": "Select option",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 11,
+  "serverSideFiltering": false,
+  "sourceData": "[\n  {\n    \"name\": \"Lowest cost\",\n    \"code\": \"LOWEST_COST_WITHOUT_CAP\"\n  },\n  {\n    \"name\": \"ROAS\",\n    \"code\": \"LOWEST_COST_WITH_MIN_ROAS\"\n  },\n  {\n    \"name\": \"Bid Cap\",\n    \"code\": \"LOWEST_COST_WITH_BID_CAP\"\n  },\n\t{\n    \"name\": \"Cost Cap\",\n    \"code\": \"COST_CAP\"\n  }\n]",
+  "topRow": 16,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "qzt11lyrs9",
+  "widgetName": "Bid_Strategy"
+}

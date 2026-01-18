@@ -1,0 +1,28 @@
+INSERT INTO meta_user_ad_accounts (business, label, ad_account_id, active)
+VALUES
+('Doc','KODOC - Car insurance - 1','1586188322402777',1),
+('Doc','KODOC - Car insurance -3','1412322680501282',1),
+('Doc','KODOC - Car insurance - 2','1516242772945429',1),
+('Doc','KODOC - Car insurance - 5','4385378801684334',1),
+('Doc','KODOC - Car insurance - 6','2639610329734601',1),
+('Doc','KODOC - Car insurance - 4','1238218515032652',1),
+('Ana','KO - Car Insurance - 1','1375001284418979',1),
+('Doc','KODOC - Car insurance - 7','1182004960730779',1),
+('Ana','KO - Car Insurance - 3','2044409979676404',1),
+('Ana','KO - Car Insurance - 5','1602151217443359',1),
+('Doc','KODOC - Car insurance - 8','2286415001864184',1),
+('Liron','SCM - Car Insurance_2','870783945204931',1),
+('Ana','KO - Car Insurance - 2','24438997445777173',1),
+('Liron','SCM - Car Insurance','457092106729513',1),
+('Ana','KO - Car Insurance - 4','1292522672633616',1),
+('Ana','KO - Car Insurance - 9','25530035220021041',1),
+('Ana','KO - Car Insurance - 10','1563718298384952',1),
+('Ana','KO - Car Insurance - 7','851863727631570',1),
+('Doc','KODOC - Car insurance - 9','1433538038422496',1),
+('Liron','SCM - Car Insurance_3','828842669219590',1),
+('Ana','KO - Car Insurance - 6','916995674089539',1),
+('Ana','KO - Car Insurance - 8','1172792648374039',1),
+('Doc','KODOC - Car insurance - 10','1401225828039761',1)
+ON DUPLICATE KEY UPDATE
+  label = VALUES(label),
+  active = VALUES(active);

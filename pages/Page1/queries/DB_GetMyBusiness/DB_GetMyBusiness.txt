@@ -1,0 +1,5 @@
+SELECT business
+FROM meta_user_business_map
+WHERE email = '{{appsmith.user.email}}'
+  AND active = 1
+LIMIT 1;

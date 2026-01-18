@@ -1,0 +1,2 @@
+DELETE FROM meta_adset_rows
+WHERE row_id = {{this.params.row_id}};

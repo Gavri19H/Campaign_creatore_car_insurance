@@ -1,0 +1,6 @@
+UPDATE meta_adset_rows
+SET
+  status = {{this.params.status}},
+  last_run_id = {{this.params.last_run_id}},
+  error = {{this.params.error}}
+WHERE row_id = {{this.params.row_id}};

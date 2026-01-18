@@ -1,0 +1,6 @@
+{
+  "mode": "{{this.params.mode}}",
+  "filename": "{{this.params.filename}}",
+  "contentType": "{{this.params.contentType}}",
+  "key": "{{this.params.key}}"
+}

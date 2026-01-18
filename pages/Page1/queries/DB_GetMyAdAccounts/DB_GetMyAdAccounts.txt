@@ -1,0 +1,8 @@
+SELECT label, ad_account_id
+FROM meta_user_ad_accounts
+WHERE active = 1
+  AND (
+    LOWER('{{appsmith.user.email}}') = 'guy@kodigital.io'
+    OR business = '{{ (appsmith.store.business || "") }}'
+  )
+ORDER BY business, label;

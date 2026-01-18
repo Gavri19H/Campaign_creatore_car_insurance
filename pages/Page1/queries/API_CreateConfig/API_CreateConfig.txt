@@ -1,0 +1,10 @@
+{
+  "key": "{{Keyname.text}}",
+  "default_status": "{{Status.selectedOptionValue}}",
+  "default_daily_budget": "{{Budget.text}}",
+  "device": "{{Device.selectedOptionValue}}",
+  "optimization_goal": "{{Optimization_Goal.selectedOptionValue}}",
+  "bid_strategy": "{{Bid_Strategy.selectedOptionValue}}",
+  "bid_control": "{{Bid.text}}",
+  "business": "{{String(appsmith?.store?.business || "Doc").trim() || "Doc"}}"
+}

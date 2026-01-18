@@ -1,0 +1,7 @@
+ALTER TABLE meta_user_ad_accounts
+  CHANGE COLUMN manager_email business VARCHAR(255) NOT NULL;
+
+DROP INDEX uniq_manager_account ON meta_user_ad_accounts;
+
+CREATE UNIQUE INDEX uniq_business_account
+  ON meta_user_ad_accounts (business, ad_account_id);

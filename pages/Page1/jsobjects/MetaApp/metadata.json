@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "694d6946a5adf73e476798e3_f1c1744f-ed34-48ce-b956-e80010dc219d",
+  "id": "Page1_MetaApp",
+  "unpublishedCollection": {
+    "name": "MetaApp",
+    "pageId": "Page1",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "_rowsRefreshInFlight",
+        "value": "false"
+      }
+    ]
+  }
+}

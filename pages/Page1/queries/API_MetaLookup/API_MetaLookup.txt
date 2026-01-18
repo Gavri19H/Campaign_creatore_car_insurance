@@ -1,0 +1,5 @@
+{
+  "action": "{{this.params.action}}",
+  "ad_account_id": "{{this.params.ad_account_id}}",
+  "campaign_id": "{{this.params.campaign_id}}"
+}

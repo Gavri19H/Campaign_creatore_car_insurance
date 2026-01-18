@@ -1,0 +1,3 @@
+SELECT * FROM meta_adset_rows 
+WHERE owner_email = 'daniel@kodigital.io' 
+ORDER BY created_at DESC;

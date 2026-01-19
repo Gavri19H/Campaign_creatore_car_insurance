@@ -1142,8 +1142,6 @@ export default {
 
     await API_MakeWebhook.run({ payload });
     await this.refreshRowsDebounced(true);
-    await API_MakeWebhook.run({ payload });
-    await this.refreshRowsDebounced(true);
     showAlert(`Run submitted: ${payload.run_id}`, "success");
   },
 

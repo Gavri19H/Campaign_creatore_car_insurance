@@ -10,5 +10,7 @@ INSERT INTO meta_user_business_map (email, business, active)
 VALUES
 ('daniel@kodigital.io','Doc',1),
 ('annamwitkop@gmail.com','Ana',1),
-('liron@media-smarter.com','Liron',1)
+('liron@media-smarter.com','Liron',1),
+('umang.g@frontstory.com','Liron',1),
+('eitan@kodigital.io','Doc',1)
 ON DUPLICATE KEY UPDATE business = VALUES(business), active = VALUES(active);

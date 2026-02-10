@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "CREATE TABLE IF NOT EXISTS meta_user_business_map (\n  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,\n  email VARCHAR(255) NOT NULL,\n  business VARCHAR(255) NOT NULL,\n  active TINYINT(1) NOT NULL DEFAULT 1,\n  UNIQUE KEY uniq_email (email)\n);\n\nINSERT INTO meta_user_business_map (email, business, active)\nVALUES\n('daniel@kodigital.io','Doc',1),\n('annamwitkop@gmail.com','Ana',1),\n('liron@media-smarter.com','Liron',1)\nON DUPLICATE KEY UPDATE business = VALUES(business), active = VALUES(active);\n",
+      "body": "CREATE TABLE IF NOT EXISTS meta_user_business_map (\n  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,\n  email VARCHAR(255) NOT NULL,\n  business VARCHAR(255) NOT NULL,\n  active TINYINT(1) NOT NULL DEFAULT 1,\n  UNIQUE KEY uniq_email (email)\n);\n\nINSERT INTO meta_user_business_map (email, business, active)\nVALUES\n('daniel@kodigital.io','Doc',1),\n('annamwitkop@gmail.com','Ana',1),\n('liron@media-smarter.com','Liron',1),\n('umang.g@frontstory.com','Liron',1),\n('eitan@kodigital.io','Doc',1)\nON DUPLICATE KEY UPDATE business = VALUES(business), active = VALUES(active);\n",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
